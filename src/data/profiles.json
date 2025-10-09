@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Joemarie A. Ronday",
+    "program": "BSCS",
+    "img": "/images/joemarie.png",
+    "motto": "Code with purpose, lead with passion."
+  },
+  {
+    "id": 2,
+    "name": "Jonjie C. Moro",
+    "program": "BSCS",
+    "img": "/images/jonjie.jpg",
+    "motto": "Innovation starts with curiosity."
+  },
+  {
+    "id": 3,
+    "name": "Dante Quintero III",
+    "program": "BSCS",
+    "img": "/images/Dante.jpg",
+    "motto": "Think logically, act creatively."
+  },
+  {
+    "id": 4,
+    "name": "Tristan Roe Alguno",
+    "program": "BSCS",
+    "img": "/images/marycris.jpg",
+    "motto": "Every system tells a story."
+  },
+  {
+    "id": 5,
+    "name": "Raymond D. Ñez",
+    "program": "BSCS",
+    "img": "/images/raymond.jpg",
+    "motto": "Dream big, debug better."
+  },
+  {
+    "id": 6,
+    "name": "Janbert C. Regalado",
+    "program": "BSCS",
+    "img": "/images/ella.jpg",
+    "motto": "Connect, analyze, transform."
+  },
+  {
+    "id": 7,
+    "name": "Ervin Nongcay",
+    "program": "BSCS",
+    "img": "/images/aisa.jpg",
+    "motto": "Believe in your code and your coffee."
+  },
+  {
+    "id": 8,
+    "name": "Gedrick Miles Carabuena",
+    "program": "BSCS",
+    "img": "/images/angelo2.jpg",
+    "motto": "Logic first, syntax later."
+  },
+  {
+    "id": 9,
+    "name": "Elmiglade Jaron",
+    "program": "BSIS",
+    "img": "/images/Elmiglade.jpg",
+    "motto": "Logic first, syntax later."
+  },
+  {
+    "id": 10,
+    "name": "Jeza",
+    "program": "BSIS",
+    "img": "/images/jeza.jpg",
+    "motto": "Logic first, syntax later."
+  }
+]
